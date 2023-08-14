@@ -11,3 +11,5 @@ If you are using a Windows system, your program should then run with the stateme
 If you are using a Linux/Unix/Mac system, your program should run with the statement:
 
 `./a.out inputFile`
+
+where, _inputFile_ is the input file, such as list.txt.

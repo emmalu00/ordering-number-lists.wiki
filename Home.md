@@ -12,4 +12,4 @@ If you are using a Linux/Unix/Mac system, your program should run with the state
 
 `./a.out inputFile`
 
-where, _inputFile_ is the input file, such as list.txt.
+where, _inputFile_ is the input file, such as `list.txt`.

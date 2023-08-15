@@ -1,15 +1,32 @@
 ## About
-This program takes an input file as a command line argument that contains several lists of numbers, each on separate lines. The program reorders these lists by size (smallest number of elements to most elements), and for each list, it sorts the numbers from least to greatest. 
+This program takes an input text file as a command line argument that contains multiple lists of numbers. The program sorts the lists by length from least to greatest, and sorts the numbers in each list from least to greatest. The results of sorting are printed to the console.
+
+For example, running the program with the following text file:
+
+<img width="300" alt="Screen Shot 2023-08-15 at 10 57 17 AM" src="https://github.com/emmalu00/ordering-number-lists/assets/106994328/79c1cad6-551a-4a6e-bd8a-488814ac751f">
+
+will generate the following output:
+
+<img width="300" alt="Screen Shot 2023-08-15 at 11 00 57 AM" src="https://github.com/emmalu00/ordering-number-lists/assets/106994328/da214268-493a-40a8-8c2d-e83f646dc9b1">
 
 ## Running the Program
-The input file will be taken as a command like argument. If the user does not enter a filename as a command line argument, the program will produce an error message and exit.
+The program must be compiled through the command line with the following statement:
 
-If you are using a Windows system, your program should then run with the statement:
+`gcc project2.c`
 
-`./a.exe inputFile`
+The program must then be run through the command line with the following statement:
 
-If you are using a Linux/Unix/Mac system, your program should run with the statement:
+Windows system:
 
-`./a.out inputFile`
+`./a.exe <inputFileName.txt>`
 
-where, _inputFile_ is the input file, such as `list.txt`.
+Linux/Unix/Mac system:
+
+`./a.out <inputFileName.txt>`
+
+where _inputFileName.txt_ is the input text file. If the user does not enter a filename as a command line argument, the program will produce an error message and exit.
+
+The file **_list.txt_** is provided as an example test file for running this program. All input files should be formatted exactly as **_list.txt_**.
+
+
+

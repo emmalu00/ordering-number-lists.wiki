@@ -10,6 +10,8 @@ will generate the following output:
 <img width="300" alt="Screen Shot 2023-08-15 at 11 00 57 AM" src="https://github.com/emmalu00/ordering-number-lists/assets/106994328/da214268-493a-40a8-8c2d-e83f646dc9b1">
 
 ## Running the Program
+_It is recommended to clone this repository to your local machine through VS Code._
+
 The program must be compiled through the command line with the following statement:
 
 `gcc orderlists.c`

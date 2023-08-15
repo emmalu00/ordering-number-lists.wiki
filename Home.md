@@ -12,7 +12,7 @@ will generate the following output:
 ## Running the Program
 The program must be compiled through the command line with the following statement:
 
-`gcc project2.c`
+`gcc orderlists.c`
 
 The program must then be run through the command line with the following statement:
 
